@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ТРУВЕЛЕВА СПА ГОЛОВЫ — Студия аква-СПА-массажа головы | Белинского, 54 · Екатеринбург</title>
+  <meta name="description" content="Студия аква-СПА-массажа головы ТРУВЕЛЕВА СПА ГОЛОВЫ на ул. Белинского, 54 в Екатеринбурге. Рейтинг 5.0 на 2ГИС. Ручной массаж, аквамассаж струями воды и глубокое расслабление от 2 500 ₽." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0D0806;
+      --surface: #170F0B;
+      --surface-2: #21150F;
+      --copper: #D79E59;
+      --copper-bright: #ECC083;
+      --cream: #F6EDE2;
+      --muted: #B6A391;
+      --line: rgba(215, 158, 89, 0.22);
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'Manrope', -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--cream);
+      font-size: 15px;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    a { color: inherit; text-decoration: none; }
+    .serif { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 0 22px; }
+
+    header {
+      position: sticky; top: 0; z-index: 40;
+      background: rgba(13, 8, 6, 0.88); backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--line);
+    }
+    .h-in { display: flex; justify-content: space-between; align-items: center; height: 74px; gap: 16px; }
+    .brand { display: flex; flex-direction: column; line-height: 1.05; }
+    .brand small { font-size: 10px; letter-spacing: 0.28em; text-transform: uppercase; color: var(--copper); }
+    .brand strong { font-family: 'Cormorant Garamond', serif; font-size: 25px; letter-spacing: 0.14em; font-weight: 500; color: var(--cream); }
+    .nav { display: none; gap: 28px; font-size: 13px; text-transform: uppercase; letter-spacing: 0.12em; color: var(--muted); }
+    .nav a:hover { color: var(--copper-bright); }
+    @media (min-width: 820px) { .nav { display: flex; } }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 13px 26px; border-radius: 999px; font-size: 13.5px; font-weight: 600;
+      letter-spacing: 0.06em; text-transform: uppercase;
+      background: linear-gradient(135deg, #D79E59 0%, #B87B37 100%);
+      color: #0D0806; border: none; transition: 0.2s; white-space: nowrap;
+    }
+    .btn:hover { filter: brightness(1.1); }
+    .btn-wire { background: transparent; color: var(--cream); border: 1px solid var(--line); }
+    .btn-wire:hover { border-color: var(--copper); color: var(--copper-bright); filter: none; }
+    .btn-sm { padding: 9px 18px; font-size: 12px; }
+
+    /* Atmospheric Copper Water-Arc Hero */
+    .hero {
+      position: relative;
+      padding: 84px 0 88px;
+      border-bottom: 1px solid var(--line);
+      background: radial-gradient(circle at 75% 30%, rgba(215, 158, 89, 0.16), transparent 52%),
+                  radial-gradient(circle at 20% 80%, rgba(184, 123, 55, 0.09), transparent 45%);
+    }
+    .hero-grid { display: grid; grid-template-columns: 1fr; gap: 44px; align-items: center; }
+    @media (min-width: 880px) { .hero-grid { grid-template-columns: 1.25fr 0.75fr; } }
+    .kicker { font-size: 11.5px; letter-spacing: 0.24em; text-transform: uppercase; color: var(--copper); margin-bottom: 20px; }
+    .hero h1 {
+      font-family: 'Cormorant Garamond', serif; font-size: clamp(44px, 7vw, 80px);
+      line-height: 0.98; margin: 0 0 22px; font-weight: 400; color: var(--cream);
+    }
+    .hero h1 em { font-style: italic; color: var(--copper-bright); }
+    .hero p { color: var(--muted); font-size: 16px; max-width: 520px; margin: 0 0 34px; }
+
+    /* 3 Sensory Pillars from their original visual identity */
+    .pillars {
+      border-left: 1px solid var(--line); padding-left: 28px;
+      display: flex; flex-direction: column; gap: 26px;
+    }
+    .pillar { display: flex; align-items: center; gap: 18px; }
+    .p-icon {
+      width: 50px; height: 50px; border-radius: 50%; border: 1px solid var(--line);
+      background: var(--surface); display: flex; align-items: center; justify-content: center;
+      color: var(--copper); flex-shrink: 0;
+    }
+    .pillar strong { display: block; font-size: 14px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--cream); }
+    .pillar span { font-size: 13px; color: var(--muted); }
+
+    /* 4 Horizontal Ritual Chapters */
+    .rituals { padding: 84px 0; border-bottom: 1px solid var(--line); }
+    .r-head { text-align: center; max-width: 620px; margin: 0 auto 48px; }
+    .r-head h2 { font-family: 'Cormorant Garamond', serif; font-size: clamp(38px, 5vw, 56px); line-height: 1.02; margin: 10px 0 12px; color: var(--copper-bright); }
+
+    .chapters { display: flex; flex-direction: column; gap: 16px; }
+    .chapter {
+      background: linear-gradient(90deg, var(--surface) 0%, var(--surface-2) 100%);
+      border: 1px solid var(--line); border-radius: 20px; padding: 28px 32px;
+      display: grid; grid-template-columns: 1fr; gap: 18px; align-items: center;
+      transition: border-color 0.2s ease, transform 0.18s ease;
+    }
+    .chapter:hover { border-color: var(--copper); transform: translateY(-2px); }
+    @media (min-width: 760px) {
+      .chapter { grid-template-columns: 120px 1fr auto; gap: 28px; }
+    }
+    .ch-time {
+      font-family: 'Cormorant Garamond', serif; font-size: 32px; line-height: 1; color: var(--copper);
+    }
+    .ch-time small { display: block; font-family: 'Manrope', sans-serif; font-size: 11px; text-transform: uppercase; letter-spacing: 0.14em; color: var(--muted); margin-top: 6px; }
+    .ch-body h3 { font-family: 'Cormorant Garamond', serif; font-size: 32px; line-height: 1.1; margin: 0 0 6px; color: var(--cream); }
+    .ch-body p { margin: 0; font-size: 14px; color: var(--muted); }
+    .ch-bar { height: 3px; background: rgba(215,158,89,0.16); border-radius: 99px; margin-top: 14px; overflow: hidden; max-width: 240px; }
+    .ch-bar i { display: block; height: 100%; background: var(--copper); }
+    .ch-right { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    @media (min-width: 760px) { .ch-right { flex-direction: column; align-items: flex-end; gap: 10px; } }
+    .ch-price { font-family: 'Cormorant Garamond', serif; font-size: 34px; font-weight: 500; color: var(--copper-bright); white-space: nowrap; }
+
+    /* Contacts */
+    .contacts { padding: 76px 0 96px; text-align: center; }
+    @media (min-width: 768px) { .contacts { padding-bottom: 64px; } }
+    .c-frame {
+      border: 1px solid var(--line); border-radius: 28px; padding: 44px 28px;
+      background: radial-gradient(circle at 50% 0%, rgba(215,158,89,0.12), transparent 60%), var(--surface);
+    }
+    .c-frame h2 { font-family: 'Cormorant Garamond', serif; font-size: clamp(34px, 4.5vw, 48px); margin: 8px 0 12px; }
+    .mob-bar {
+      position: fixed; left: 0; right: 0; bottom: 0; z-index: 50;
+      background: rgba(13,8,6,0.96); border-top: 1px solid var(--line); padding: 10px 16px; display: flex; gap: 10px;
+    }
+    .mob-bar .btn { flex: 1; }
+    @media (min-width: 768px) { .mob-bar { display: none; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap h-in">
+      <a href="#top" class="brand">
+        <small>Трувелева</small>
+        <strong>СПА ГОЛОВЫ</strong>
+      </a>
+      <nav class="nav">
+        <a href="#rituals">Прайс-лист</a>
+        <a href="#contacts">Белинского, 54</a>
+      </nav>
+      <a href="tel:+79638508210" class="btn btn-sm">Записаться</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <a href="https://2gis.ru/ekaterinburg/firm/70000001117441018" target="_blank" rel="noopener" class="kicker">★ 5.0 на 2ГИС · Екатеринбург · ул. Белинского, 54</a>
+          <h1>Аква-СПА <em>массаж головы</em></h1>
+          <p>
+            Тёплая дуга живой воды, глубокая ручная проработка кожи головы и шейно-воротниковой зоны,
+            ароматерапия и полное отключение от городского шума на улице Белинского, 54.
+          </p>
+          <div style="display:flex; flex-wrap:wrap; gap:12px;">
+            <a href="tel:+79638508210" class="btn">Записаться по телефону</a>
+            <a href="#rituals" class="btn btn-wire">Выбрать программу</a>
+          </div>
+        </div>
+
+        <div class="pillars">
+          <div class="pillar">
+            <div class="p-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M18 11V6a2 2 0 0 0-4 0v4M14 10V4a2 2 0 0 0-4 0v6M10 10.5V6a2 2 0 0 0-4 0v8a6 6 0 0 0 12 0v-3a2 2 0 0 0-4 0"/></svg>
+            </div>
+            <div><strong>Ручной массаж</strong><span>Снятие спазмов и бережный уход за кожей головы</span></div>
+          </div>
+          <div class="pillar">
+            <div class="p-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+            </div>
+            <div><strong>Аквамассаж струями воды</strong><span>Фирменная водная дуга с тёплыми струями</span></div>
+          </div>
+          <div class="pillar">
+            <div class="p-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3c2.5 3.5 3.5 6.5 3.5 9a3.5 3.5 0 1 1-7 0c0-2.5 1-5.5 3.5-9z"/><path d="M5 13c2.5 0 5 1.5 7 4 2-2.5 4.5-4 7-4 0 4-3 7-7 7s-7-3-7-7z"/></svg>
+            </div>
+            <div><strong>Глубокое расслабление</strong><span>Перезагрузка нервной системы за 40–120 минут</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="rituals" id="rituals">
+      <div class="wrap">
+        <div class="r-head">
+          <div class="kicker" style="margin-bottom:6px;">4 уровня погружения</div>
+          <h2>Прайс-лист</h2>
+          <p style="margin:0; color:var(--muted);">От 40-минутного знакомства с аква-массажем до двухчасового премиального ритуала.</p>
+        </div>
+
+        <div class="chapters">
+          <article class="chapter">
+            <div class="ch-time">40 мин<small>Уровень I</small></div>
+            <div class="ch-body">
+              <h3>«Первое знакомство»</h3>
+              <p>Идеальный формат, чтобы впервые прочувствовать эффект водной дуги и ручного массажа головы.</p>
+              <div class="ch-bar"><i style="width:33%;"></i></div>
+            </div>
+            <div class="ch-right">
+              <span class="ch-price">2 500 ₽</span>
+              <a href="tel:+79638508210" class="btn btn-wire btn-sm">Записаться</a>
+            </div>
+          </article>
+
+          <article class="chapter">
+            <div class="ch-time">60 мин<small>Уровень II</small></div>
+            <div class="ch-body">
+              <h3>«Базовый СПА»</h3>
+              <p>Полноценный часовой сеанс аквамассажа и глубокой ручной проработки для снятия усталости.</p>
+              <div class="ch-bar"><i style="width:52%;"></i></div>
+            </div>
+            <div class="ch-right">
+              <span class="ch-price">4 450 ₽</span>
+              <a href="tel:+79638508210" class="btn btn-wire btn-sm">Записаться</a>
+            </div>
+          </article>
+
+          <article class="chapter" style="border-color: var(--copper);">
+            <div class="ch-time">1 ч 30 мин<small>Уровень III · Выбор гостей</small></div>
+            <div class="ch-body">
+              <h3>«Максимальный релакс»</h3>
+              <p>Полтора часа медитативного водного СПА и ручного массажа для полной перезагрузки головы и тела.</p>
+              <div class="ch-bar"><i style="width:76%;"></i></div>
+            </div>
+            <div class="ch-right">
+              <span class="ch-price">5 900 ₽</span>
+              <a href="tel:+79638508210" class="btn btn-sm">Выбрать сеанс</a>
+            </div>
+          </article>
+
+          <article class="chapter">
+            <div class="ch-time">120 мин<small>Уровень IV</small></div>
+            <div class="ch-body">
+              <h3>«Премиум релакс»</h3>
+              <p>Двухчасовой флагманский ритуал аква-СПА головы без спешки — максимальный уход и отдых.</p>
+              <div class="ch-bar"><i style="width:100%;"></i></div>
+            </div>
+            <div class="ch-right">
+              <span class="ch-price">8 900 ₽</span>
+              <a href="tel:+79638508210" class="btn btn-wire btn-sm">Записаться</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contacts" id="contacts">
+      <div class="wrap">
+        <div class="c-frame">
+          <div class="kicker" style="margin-bottom:8px;">Запись на ритуал</div>
+          <h2>г. Екатеринбург, ул. Белинского, 54</h2>
+          <p style="margin:0 0 26px; color:var(--muted);">Телефон студии: <a href="tel:+79638508210" style="color:var(--cream); font-weight:600;">+7 (963) 850-82-10</a> · Рейтинг 5.0 на 2ГИС</p>
+          <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:12px;">
+            <a href="tel:+79638508210" class="btn">Позвонить и записаться</a>
+            <a href="https://2gis.ru/ekaterinburg/firm/70000001117441018" target="_blank" rel="noopener" class="btn btn-wire">Открыть в 2ГИС</a>
+          </div>
+        </div>
+        <div style="font-size:12.5px; color:var(--muted); margin-top:24px;">© Трувелева СПА головы · Студия аква-СПА-массажа головы · Екатеринбург, ул. Белинского, 54</div>
+      </div>
+    </section>
+  </main>
+
+  <div class="mob-bar">
+    <a href="https://2gis.ru/ekaterinburg/firm/70000001117441018" target="_blank" rel="noopener" class="btn btn-wire btn-sm">2ГИС</a>
+    <a href="tel:+79638508210" class="btn btn-sm">Позвонить</a>
+  </div>
+</body>
+</html>
